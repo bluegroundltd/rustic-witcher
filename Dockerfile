@@ -1,4 +1,4 @@
-ARG RUST_VERSION=1.97.1
+ARG RUST_VERSION=1.100.1
 ARG IMAGE_NAME="public.ecr.aws/docker/library/rust:${RUST_VERSION}-slim-bookworm"
 
 # Dependency caching with cargo-chef: dependencies are compiled in their own
